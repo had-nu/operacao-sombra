@@ -1,0 +1,711 @@
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram1.jpeg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : tsdiagram1.jpeg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs1
+[System]        FileSize                        : 657 kB
+[System]        FileModifyDate                  : 2026:12:14 23:15:48+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:55+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ImageWidth                      : 1344
+[File]          ImageHeight                     : 756
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : inches
+[JFIF]          XResolution                     : 300
+[JFIF]          YResolution                     : 300
+[JUMBF]         JUMDType                        : (c2pa)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:7aa59973-a478-beba-4f98-4d42eb3db6ee
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.ingredient.v3
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1013 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 2110 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 2 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 5cf08d53-c984-7db6-80da-43244da87f43
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 5965
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.created
+[CBOR]          ActionsDescription              : Created by Google Generative AI.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 1655 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 6 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1011 bytes, use -b option to extract), null
+[CBOR]          Item1SigTst2TstTokensVal        : (Binary data 2015 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : ac54b5dd-bca4-a564-d44a-47dca955adbd
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.ingredient.v3, self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:7aa59973-a478-beba-4f98-4d42eb3db6ee/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 15027
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.opened, c2pa.edited
+[CBOR]          ActionsParametersIngredientsUrl : self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+[CBOR]          ActionsParametersIngredientsHash: (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ActionsDescription              : Added imperceptible SynthId watermark.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Format                          : image/jpeg
+[CBOR]          Relationship                    : parentOf
+[CBOR]          ValidationResultsActiveManifestSuccessCode: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+[CBOR]          ValidationResultsActiveManifestSuccessUrl: self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.assertions/c2pa.hash.data
+[CBOR]          ValidationResultsActiveManifestInformationalCode: signingCredential.ocsp.skipped
+[CBOR]          ValidationResultsActiveManifestInformationalUrl: self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature
+[CBOR]          ActiveManifestUrl               : self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f
+[CBOR]          ActiveManifestHash              : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ClaimSignatureUrl               : self#jumbf=/c2pa/urn:c2pa:16ea8a23-16d1-cdef-268b-47eda59cd68f/c2pa.signature
+[CBOR]          ClaimSignatureHash              : (Binary data 32 bytes, use -b option to extract)
+[Jpeg2000]      C2PAHashDataSalt                : a75d3ebf064f0fc6f14a689962d47e72
+[Jpeg2000]      C2PAActionsV2Salt               : 6beff707c649a665eb43ba7395febf47
+[Jpeg2000]      C2PAHashDataSalt                : 70d95f2a5bb38e9b9cfbc02e27c49c3d
+[Jpeg2000]      C2PAActionsV2Salt               : 016a76a95b6f3d873671061073262491
+[Jpeg2000]      C2PAIngredientV3Salt            : a32311bdb724e45492c670e65fb6af10
+[Composite]     ImageSize                       : 1344x756
+[Composite]     Megapixels                      : 1.0
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram2.jpeg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : tsdiagram2.jpeg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs1
+[System]        FileSize                        : 663 kB
+[System]        FileModifyDate                  : 2026:12:14 23:15:58+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ImageWidth                      : 1344
+[File]          ImageHeight                     : 756
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : inches
+[JFIF]          XResolution                     : 300
+[JFIF]          YResolution                     : 300
+[JUMBF]         JUMDType                        : (c2pa)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:6a3695f2-081d-4c3c-71b5-4a0f5dd55502
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.ingredient.v3
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1013 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 2110 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 2 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 9abfbc96-933a-14aa-afd5-42a2299617f2
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 5965
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.created
+[CBOR]          ActionsDescription              : Created by Google Generative AI.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 1656 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 6 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1011 bytes, use -b option to extract), null
+[CBOR]          Item1SigTst2TstTokensVal        : (Binary data 2014 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 911da6f8-6e50-97f1-74d1-437c04ba4438
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.ingredient.v3, self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:6a3695f2-081d-4c3c-71b5-4a0f5dd55502/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 15027
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.opened, c2pa.edited
+[CBOR]          ActionsParametersIngredientsUrl : self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+[CBOR]          ActionsParametersIngredientsHash: (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ActionsDescription              : Added imperceptible SynthId watermark.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Format                          : image/jpeg
+[CBOR]          Relationship                    : parentOf
+[CBOR]          ValidationResultsActiveManifestSuccessCode: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+[CBOR]          ValidationResultsActiveManifestSuccessUrl: self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.assertions/c2pa.hash.data
+[CBOR]          ValidationResultsActiveManifestInformationalCode: signingCredential.ocsp.skipped
+[CBOR]          ValidationResultsActiveManifestInformationalUrl: self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature
+[CBOR]          ActiveManifestUrl               : self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c
+[CBOR]          ActiveManifestHash              : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ClaimSignatureUrl               : self#jumbf=/c2pa/urn:c2pa:55ed88dc-f19d-1089-912f-4e971c2f845c/c2pa.signature
+[CBOR]          ClaimSignatureHash              : (Binary data 32 bytes, use -b option to extract)
+[Jpeg2000]      C2PAHashDataSalt                : fbf6ac8fa6fa561c30fa384ac5ba62d6
+[Jpeg2000]      C2PAActionsV2Salt               : 6fad404b0e6767bb111c4892602bde7e
+[Jpeg2000]      C2PAHashDataSalt                : e6f4531c716e05f749db62a165295e0d
+[Jpeg2000]      C2PAActionsV2Salt               : 583a11052e5804bb10b77658e29855ae
+[Jpeg2000]      C2PAIngredientV3Salt            : 9e641699a7e02182e9be2c3b39c07729
+[Composite]     ImageSize                       : 1344x756
+[Composite]     Megapixels                      : 1.0
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram3.jpeg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : tsdiagram3.jpeg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs1
+[System]        FileSize                        : 601 kB
+[System]        FileModifyDate                  : 2026:12:14 23:16:04+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ImageWidth                      : 1344
+[File]          ImageHeight                     : 756
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : inches
+[JFIF]          XResolution                     : 300
+[JFIF]          YResolution                     : 300
+[JUMBF]         JUMDType                        : (c2pa)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:80b48ef6-3ffa-49c9-9663-453ffd0751fe
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.ingredient.v3
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1013 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 2110 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 2 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : a130b670-dd3c-35ec-5767-4c9922b3082a
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 5965
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.created
+[CBOR]          ActionsDescription              : Created by Google Generative AI.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 1655 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 6 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1011 bytes, use -b option to extract), null
+[CBOR]          Item1SigTst2TstTokensVal        : (Binary data 2015 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : bcaf83a1-d138-15fe-e33a-47feaebaf10c
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.ingredient.v3, self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:80b48ef6-3ffa-49c9-9663-453ffd0751fe/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 15027
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.opened, c2pa.edited
+[CBOR]          ActionsParametersIngredientsUrl : self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+[CBOR]          ActionsParametersIngredientsHash: (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ActionsDescription              : Added imperceptible SynthId watermark.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Format                          : image/jpeg
+[CBOR]          Relationship                    : parentOf
+[CBOR]          ValidationResultsActiveManifestSuccessCode: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+[CBOR]          ValidationResultsActiveManifestSuccessUrl: self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.assertions/c2pa.hash.data
+[CBOR]          ValidationResultsActiveManifestInformationalCode: signingCredential.ocsp.skipped
+[CBOR]          ValidationResultsActiveManifestInformationalUrl: self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature
+[CBOR]          ActiveManifestUrl               : self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452
+[CBOR]          ActiveManifestHash              : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ClaimSignatureUrl               : self#jumbf=/c2pa/urn:c2pa:11e09c8e-8f4d-cd9a-1335-458ddfb4f452/c2pa.signature
+[CBOR]          ClaimSignatureHash              : (Binary data 32 bytes, use -b option to extract)
+[Jpeg2000]      C2PAHashDataSalt                : afb0e5dc84f706da7c3da257f26e8ea0
+[Jpeg2000]      C2PAActionsV2Salt               : 3ab611191c11476b762c200d71866fce
+[Jpeg2000]      C2PAHashDataSalt                : 78081b8f80adc8037419e8b42dc75ebc
+[Jpeg2000]      C2PAActionsV2Salt               : 1b14d389750f7117a028c533b4dac5de
+[Jpeg2000]      C2PAIngredientV3Salt            : 7e8dde6891099d49da52ea5bbb5fd33a
+[Composite]     ImageSize                       : 1344x756
+[Composite]     Megapixels                      : 1.0
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram4.jpeg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : tsdiagram4.jpeg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs1
+[System]        FileSize                        : 655 kB
+[System]        FileModifyDate                  : 2026:12:14 23:16:07+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ImageWidth                      : 1344
+[File]          ImageHeight                     : 756
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : inches
+[JFIF]          XResolution                     : 300
+[JFIF]          YResolution                     : 300
+[JUMBF]         JUMDType                        : (c2pa)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:0f51bb2b-f5b5-7270-290f-453497f977d6
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.ingredient.v3
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1013 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 2110 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 2 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 7673b356-40b5-960a-9f15-418b7732cd15
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 5965
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.created
+[CBOR]          ActionsDescription              : Created by Google Generative AI.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 1655 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 6 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1011 bytes, use -b option to extract), null
+[CBOR]          Item1SigTst2TstTokensVal        : (Binary data 2015 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 6547a128-001e-d306-717a-4780d232aa1d
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.ingredient.v3, self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:0f51bb2b-f5b5-7270-290f-453497f977d6/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 15027
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.opened, c2pa.edited
+[CBOR]          ActionsParametersIngredientsUrl : self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+[CBOR]          ActionsParametersIngredientsHash: (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ActionsDescription              : Added imperceptible SynthId watermark.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Format                          : image/jpeg
+[CBOR]          Relationship                    : parentOf
+[CBOR]          ValidationResultsActiveManifestSuccessCode: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+[CBOR]          ValidationResultsActiveManifestSuccessUrl: self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.assertions/c2pa.hash.data
+[CBOR]          ValidationResultsActiveManifestInformationalCode: signingCredential.ocsp.skipped
+[CBOR]          ValidationResultsActiveManifestInformationalUrl: self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature
+[CBOR]          ActiveManifestUrl               : self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e
+[CBOR]          ActiveManifestHash              : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ClaimSignatureUrl               : self#jumbf=/c2pa/urn:c2pa:3733975e-4dc7-2691-c727-47923d80b70e/c2pa.signature
+[CBOR]          ClaimSignatureHash              : (Binary data 32 bytes, use -b option to extract)
+[Jpeg2000]      C2PAHashDataSalt                : b35bbe90b86a2625f867a46770837e30
+[Jpeg2000]      C2PAActionsV2Salt               : c641eb7abfa90c6c19cebdd6d468b980
+[Jpeg2000]      C2PAHashDataSalt                : 2ab7c6e4098746897139f875d991e976
+[Jpeg2000]      C2PAActionsV2Salt               : 6b8615695a4b406b60d611660e26d2b7
+[Jpeg2000]      C2PAIngredientV3Salt            : 6b123ddcc4a4290479a244736ed6b5f7
+[Composite]     ImageSize                       : 1344x756
+[Composite]     Megapixels                      : 1.0
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram5.jpeg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : tsdiagram5.jpeg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs1
+[System]        FileSize                        : 700 kB
+[System]        FileModifyDate                  : 2026:12:14 23:16:12+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ImageWidth                      : 1344
+[File]          ImageHeight                     : 756
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : inches
+[JFIF]          XResolution                     : 300
+[JFIF]          YResolution                     : 300
+[JUMBF]         JUMDType                        : (c2pa)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (c2ma)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : urn:c2pa:4de59b6f-af02-38b9-d58a-4f7cc5fd8c8a
+[JUMBF]         JUMDType                        : (c2cs)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.signature
+[JUMBF]         JUMDType                        : (c2cl)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.claim.v2
+[JUMBF]         JUMDType                        : (c2as)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label
+[JUMBF]         JUMDLabel                       : c2pa.assertions
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.hash.data
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.actions.v2
+[JUMBF]         JUMDType                        : (cbor)-0011-0010-800000aa00389b71
+[JUMBF]         JUMDToggles                     : Requestable, Label, [4]
+[JUMBF]         JUMDLabel                       : c2pa.ingredient.v3
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1013 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 2110 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 2 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : 85448890-44b7-964a-3080-45b55d4c9d04
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 5965
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.created
+[CBOR]          ActionsDescription              : Created by Google Generative AI.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Item0                           : (Binary data 1578 bytes, use -b option to extract)
+[CBOR]          Item1Pad                        : (Binary data 1652 bytes, use -b option to extract)
+[CBOR]          Item1Pad2                       : (Binary data 6 bytes, use -b option to extract)
+[CBOR]          Item1RValsOcspVals              : (Binary data 1011 bytes, use -b option to extract), null
+[CBOR]          Item1SigTst2TstTokensVal        : (Binary data 2018 bytes, use -b option to extract)
+[CBOR]          Item2                           : null
+[CBOR]          Item3                           : (Binary data 64 bytes, use -b option to extract)
+[CBOR]          InstanceID                      : eb158d40-0300-0d72-ccc5-44a719a0e2db
+[CBOR]          Claim_Generator_InfoName        : Google C2PA Core Generator Library
+[CBOR]          Claim_Generator_InfoVersion     : 1041230941:1041230941
+[CBOR]          Created_AssertionsUrl           : self#jumbf=c2pa.assertions/c2pa.ingredient.v3, self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+[CBOR]          Created_AssertionsHash          : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Signature                       : self#jumbf=/c2pa/urn:c2pa:4de59b6f-af02-38b9-d58a-4f7cc5fd8c8a/c2pa.signature
+[CBOR]          Alg                             : sha256
+[CBOR]          ExclusionsStart                 : 20
+[CBOR]          ExclusionsLength                : 15027
+[CBOR]          Alg                             : sha256
+[CBOR]          Hash                            : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          Pad                             : (Binary data 14 bytes, use -b option to extract)
+[CBOR]          ActionsAction                   : c2pa.opened, c2pa.edited
+[CBOR]          ActionsParametersIngredientsUrl : self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+[CBOR]          ActionsParametersIngredientsHash: (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ActionsDescription              : Added imperceptible SynthId watermark.
+[CBOR]          ActionsDigitalSourceType        : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+[CBOR]          Format                          : image/jpeg
+[CBOR]          Relationship                    : parentOf
+[CBOR]          ValidationResultsActiveManifestSuccessCode: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+[CBOR]          ValidationResultsActiveManifestSuccessUrl: self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.assertions/c2pa.hash.data
+[CBOR]          ValidationResultsActiveManifestInformationalCode: signingCredential.ocsp.skipped
+[CBOR]          ValidationResultsActiveManifestInformationalUrl: self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature
+[CBOR]          ActiveManifestUrl               : self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397
+[CBOR]          ActiveManifestHash              : (Binary data 32 bytes, use -b option to extract)
+[CBOR]          ClaimSignatureUrl               : self#jumbf=/c2pa/urn:c2pa:1062a701-8f3d-3ef7-4cdb-4ebd45c8a397/c2pa.signature
+[CBOR]          ClaimSignatureHash              : (Binary data 32 bytes, use -b option to extract)
+[Jpeg2000]      C2PAHashDataSalt                : 401f370a1bbf8fc15e6f53d012cabfd3
+[Jpeg2000]      C2PAActionsV2Salt               : 7e5b09fee9e108d35bbf8b74dc8b7e71
+[Jpeg2000]      C2PAHashDataSalt                : b5dcd222837036d356f5408abd096d95
+[Jpeg2000]      C2PAActionsV2Salt               : 5f5c38d117c9f075da80dcc72c475bd0
+[Jpeg2000]      C2PAIngredientV3Salt            : 0b25abd90e1c3c240c56ec955d2ddd44
+[Composite]     ImageSize                       : 1344x756
+[Composite]     Megapixels                      : 1.0
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs2/Captura de ecrã 2026-10-07 134602.png
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : Captura de ecrã 2026-10-07 134602.png
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs2
+[System]        FileSize                        : 134 kB
+[System]        FileModifyDate                  : 2026:12:15 00:06:00+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : PNG
+[File]          FileTypeExtension               : png
+[File]          MIMEType                        : image/png
+[PNG]           ImageWidth                      : 603
+[PNG]           ImageHeight                     : 502
+[PNG]           BitDepth                        : 8
+[PNG]           ColorType                       : RGB
+[PNG]           Compression                     : Deflate/Inflate
+[PNG]           Filter                          : Adaptive
+[PNG]           Interlace                       : Noninterlaced
+[PNG-pHYs]      PixelsPerUnitX                  : 5669
+[PNG-pHYs]      PixelsPerUnitY                  : 5669
+[PNG-pHYs]      PixelUnits                      : meters
+[Composite]     ImageSize                       : 603x502
+[Composite]     Megapixels                      : 0.303
+======== docs/registo/extracao/e01-TL0qlr/documentos/docs2/Screenshot 2026-11-04 121428.jpg
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : Screenshot 2026-11-04 121428.jpg
+[System]        Directory                       : docs/registo/extracao/e01-TL0qlr/documentos/docs2
+[System]        FileSize                        : 165 kB
+[System]        FileModifyDate                  : 2026:12:14 23:56:18+00:00
+[System]        FileAccessDate                  : 1600:12:31 23:23:15-00:37
+[System]        FileInodeChangeDate             : 2026:12:18 16:51:56+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : JPEG
+[File]          FileTypeExtension               : jpg
+[File]          MIMEType                        : image/jpeg
+[File]          ExifByteOrder                   : Big-endian (Motorola, MM)
+[File]          ImageWidth                      : 1033
+[File]          ImageHeight                     : 698
+[File]          EncodingProcess                 : Baseline DCT, Huffman coding
+[File]          BitsPerSample                   : 8
+[File]          ColorComponents                 : 3
+[File]          YCbCrSubSampling                : YCbCr4:2:0 (2 2)
+[IFD0]          ImageDescription                : 
+[ExifIFD]       ColorSpace                      : sRGB
+[GPS]           GPSLatitude                     : 41 deg 44' 31.36"
+[GPS]           GPSLongitude                    : 7 deg 28' 21.84"
+[JFIF]          JFIFVersion                     : 1.01
+[JFIF]          ResolutionUnit                  : None
+[JFIF]          XResolution                     : 1
+[JFIF]          YResolution                     : 1
+[ICC-header]    ProfileCMMType                  : 
+[ICC-header]    ProfileVersion                  : 4.3.0
+[ICC-header]    ProfileClass                    : Display Device Profile
+[ICC-header]    ColorSpaceData                  : RGB
+[ICC-header]    ProfileConnectionSpace          : XYZ
+[ICC-header]    ProfileDateTime                 : 2016:01:01 00:00:00
+[ICC-header]    ProfileFileSignature            : acsp
+[ICC-header]    PrimaryPlatform                 : Unknown ()
+[ICC-header]    CMMFlags                        : Not Embedded, Independent
+[ICC-header]    DeviceManufacturer              : 
+[ICC-header]    DeviceModel                     : 
+[ICC-header]    DeviceAttributes                : Reflective, Glossy, Positive, Color
+[ICC-header]    RenderingIntent                 : Media-Relative Colorimetric
+[ICC-header]    ConnectionSpaceIlluminant       : 0.9642 1 0.82491
+[ICC-header]    ProfileCreator                  : 
+[ICC-header]    ProfileID                       : 0
+[ICC_Profile]   ProfileDescription              : sRGB
+[ICC_Profile]   RedMatrixColumn                 : 0.43607 0.22249 0.01392
+[ICC_Profile]   GreenMatrixColumn               : 0.38515 0.71687 0.09708
+[ICC_Profile]   BlueMatrixColumn                : 0.14307 0.06061 0.7141
+[ICC_Profile]   MediaWhitePoint                 : 0.9642 1 0.82491
+[ICC_Profile]   RedTRC                          : (Binary data 40 bytes, use -b option to extract)
+[ICC_Profile]   GreenTRC                        : (Binary data 40 bytes, use -b option to extract)
+[ICC_Profile]   BlueTRC                         : (Binary data 40 bytes, use -b option to extract)
+[ICC_Profile]   ProfileCopyright                : Google Inc. 2016
+[Composite]     ImageSize                       : 1033x698
+[Composite]     Megapixels                      : 0.721
+[Composite]     GPSPosition                     : 41 deg 44' 31.36", 7 deg 28' 21.84"
+    4 directories scanned
+    7 image files read

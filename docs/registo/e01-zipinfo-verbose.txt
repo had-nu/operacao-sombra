@@ -1,0 +1,409 @@
+Archive:  docs/trabalho/documentos.zip
+There is no zipfile comment.
+
+End-of-central-directory record:
+-------------------------------
+
+  Zip archive file size:                   3484340 (0000000000352AB4h)
+  Actual end-cent-dir record offset:       3484318 (0000000000352A9Eh)
+  Expected end-cent-dir record offset:     3484318 (0000000000352A9Eh)
+  (based on the length of the central directory and its expected offset)
+
+  This zipfile constitutes the sole disk of a single-part archive; its
+  central directory contains 11 entries.
+  The central directory is 1390 (000000000000056Eh) bytes long,
+  and its (expected) offset in bytes from the beginning of the zipfile
+  is 3482928 (0000000000352530h).
+
+
+Central directory entry #1:
+---------------------------
+
+  documentos/
+
+  offset of local header from start of archive:   0
+                                                  (0000000000000000h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   2.0
+  compression method:                             none (stored)
+  file security status:                           not encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 15 00:11:14
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                0 bytes
+  uncompressed size:                              0 bytes
+  length of filename:                             11 characters
+  length of extra field:                          36 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (10 hex):                dir 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 6e bf 51 cb 28 8c dd 01 00 00 00 00.
+
+  There is no file comment.
+
+Central directory entry #2:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/
+
+  offset of local header from start of archive:   41
+                                                  (0000000000000029h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   2.0
+  compression method:                             none (stored)
+  file security status:                           not encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:19:14
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                0 bytes
+  uncompressed size:                              0 bytes
+  length of filename:                             17 characters
+  length of extra field:                          36 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (10 hex):                dir 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 66 e5 c5 87 21 8c dd 01 00 00 00 00.
+
+  There is no file comment.
+
+Central directory entry #3:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/tsdiagram1.jpeg
+
+  offset of local header from start of archive:   88
+                                                  (0000000000000058h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:15:50
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                638236 bytes
+  uncompressed size:                              657389 bytes
+  length of filename:                             32 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 1b 62 e0 0d 21 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #4:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/tsdiagram2.jpeg
+
+  offset of local header from start of archive:   638397
+                                                  (000000000009BDBDh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:16:00
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                644676 bytes
+  uncompressed size:                              663307 bytes
+  length of filename:                             32 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 7b 34 04 14 21 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #5:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/tsdiagram3.jpeg
+
+  offset of local header from start of archive:   1283146
+                                                  (000000000013944Ah) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:16:06
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                583255 bytes
+  uncompressed size:                              601270 bytes
+  length of filename:                             32 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 ad 74 59 17 21 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #6:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/tsdiagram4.jpeg
+
+  offset of local header from start of archive:   1866474
+                                                  (00000000001C7AEAh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:16:08
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                635948 bytes
+  uncompressed size:                              655004 bytes
+  length of filename:                             32 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 7f 56 68 19 21 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #7:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs1/tsdiagram5.jpeg
+
+  offset of local header from start of archive:   2502495
+                                                  (0000000000262F5Fh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:16:14
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                682278 bytes
+  uncompressed size:                              700281 bytes
+  length of filename:                             32 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 5e 8b ea 1b 21 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #8:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs2/
+
+  offset of local header from start of archive:   3184846
+                                                  (00000000003098CEh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   2.0
+  compression method:                             none (stored)
+  file security status:                           not encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 15 00:08:26
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                0 bytes
+  uncompressed size:                              0 bytes
+  length of filename:                             17 characters
+  length of extra field:                          36 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (11 hex):                rdo dir 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 82 34 e1 66 28 8c dd 01 00 00 00 00.
+
+  There is no file comment.
+
+Central directory entry #9:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs2/Captura de ecrã 2026-10-07 134602.png
+
+  offset of local header from start of archive:   3184893
+                                                  (00000000003098FDh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 15 00:06:02
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                133051 bytes
+  uncompressed size:                              134100 bytes
+  length of filename:                             54 characters
+  length of extra field:                          111 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 0a ab 05 11 28 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x7075 (UTF8 path name) and 60 data bytes. The first
+    24 UTF8 bytes in the extra field (V1, ASCII name CRC `1722f949') are:
+    64 6f 63 75 6d 65 6e 74 6f 73 2f 64 6f 63 73 32 2f 43 61 70 74 75 72 61.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #10:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs2/desktop.ini
+
+  offset of local header from start of archive:   3318103
+                                                  (000000000032A157h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:24:04
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                170 bytes
+  uncompressed size:                              502 bytes
+  length of filename:                             28 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (06 hex):                hid sys 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 33 b1 0d 34 22 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+
+Central directory entry #11:
+---------------------------
+
+  There are an extra -36 bytes preceding this file.
+
+  documentos/docs2/Screenshot 2026-11-04 121428.jpg
+
+  offset of local header from start of archive:   3318342
+                                                  (000000000032A246h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   6.3
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   5.1
+  compression method:                             unknown (99)
+  file security status:                           encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2026 Dec 14 23:56:20
+  32-bit CRC value (hex):                         00000000
+  compressed size:                                164496 bytes
+  uncompressed size:                              165345 bytes
+  length of filename:                             49 characters
+  length of extra field:                          47 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  The central-directory extra field contains:
+  - A subfield with ID 0x000a (PKWARE Win32) and 32 data bytes.  The first
+    20 are:   00 00 00 00 01 00 18 00 72 d4 59 b6 26 8c dd 01 00 00 00 00.
+  - A subfield with ID 0x9901 (unknown) and 7 data bytes:
+    02 00 41 45 03 08 00.
+
+  There is no file comment.
+

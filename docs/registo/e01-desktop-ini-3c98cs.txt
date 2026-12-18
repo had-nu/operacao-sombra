@@ -1,0 +1,7 @@
+[LocalizedFileNames]
+Captura de ecrã 2026-10-07 134602.png=@Captura de ecrã 2026-10-07 134602.png,0
+Captura de ecrã 2026-08-24 122409.png=@Captura de ecrã 2026-08-24 122409.png,0
+Captura de ecrã 2026-06-17 102321.png=@Captura de ecrã 2026-06-17 102321.png,0
+Captura de ecrã 2026-05-28 101850.png=@Captura de ecrã 2026-05-28 101850.png,0
+Captura de ecrã 2026-03-09 011520.png=@Captura de ecrã 2026-03-09 011520.png,0
+Captura de ecrã 2026-03-09 011420.png=@Captura de ecrã 2026-03-09 011420.png,0

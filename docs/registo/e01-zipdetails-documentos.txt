@@ -1,0 +1,649 @@
+
+000000 LOCAL HEADER #1       04034B50 (67324752)
+000004 Extract Zip Spec      14 (20) '2.0'
+000005 Extract OS            00 (0) 'MS-DOS'
+000006 General Purpose Flag  0000 (0)
+000008 Compression Method    0000 (0) 'Stored'
+00000A Modification Time     5D8F0167 (1569653095) 'Tue Dec 15 00:11:14 2026'
+00000E CRC                   00000000 (0)
+000012 Compressed Size       00000000 (0)
+000016 Uncompressed Size     00000000 (0)
+00001A Filename Length       000B (11)
+00001C Extra Length          0000 (0)
+00001E Filename              'documentos/'
+
+000029 LOCAL HEADER #2       04034B50 (67324752)
+00002D Extract Zip Spec      14 (20) '2.0'
+00002E Extract OS            00 (0) 'MS-DOS'
+00002F General Purpose Flag  0000 (0)
+000031 Compression Method    0000 (0) 'Stored'
+000033 Modification Time     5D8EBA67 (1569634919) 'Mon Dec 14 23:19:14 2026'
+000037 CRC                   00000000 (0)
+00003B Compressed Size       00000000 (0)
+00003F Uncompressed Size     00000000 (0)
+000043 Filename Length       0011 (17)
+000045 Extra Length          0000 (0)
+000047 Filename              'documentos/docs1/'
+
+000058 LOCAL HEADER #3       04034B50 (67324752)
+00005C Extract Zip Spec      33 (51) '5.1'
+00005D Extract OS            00 (0) 'MS-DOS'
+00005E General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+000060 Compression Method    0063 (99) 'AES Encryption'
+000062 Modification Time     5D8EB9F9 (1569634809) 'Mon Dec 14 23:15:50 2026'
+000066 CRC                   00000000 (0)
+00006A Compressed Size       0009BD1C (638236)
+00006E Uncompressed Size     000A07ED (657389)
+000072 Filename Length       0020 (32)
+000074 Extra Length          000B (11)
+000076 Filename              'documentos/docs1/tsdiagram1.jpeg'
+000096 Extra ID #1           9901 (39169) 'AES Encryption'
+000098   Length              0007 (7)
+00009A   Vendor Version      0002 (2) 'AE-2'
+00009C   Vendor ID           4541 (17729) 'AE'
+00009E   Encryption Strength 03 (3) '256-bit encryption key'
+00009F   Compression Method  0008 (8) 'Deflated'
+0000A1 AES Salt              5E 1C 1C 4C 74 78 B8 74 D4 44 0D 32 CF 0B 4F 46
+0000B1 AES Pwd Ver           52 46
+0000B3 PAYLOAD
+09BDB3 AES Auth              A1 29 EC 2D E4 6C 4E 3A A3 F8
+
+09BDBD LOCAL HEADER #4       04034B50 (67324752)
+09BDC1 Extract Zip Spec      33 (51) '5.1'
+09BDC2 Extract OS            00 (0) 'MS-DOS'
+09BDC3 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+09BDC5 Compression Method    0063 (99) 'AES Encryption'
+09BDC7 Modification Time     5D8EBA00 (1569634816) 'Mon Dec 14 23:16:00 2026'
+09BDCB CRC                   00000000 (0)
+09BDCF Compressed Size       0009D644 (644676)
+09BDD3 Uncompressed Size     000A1F0B (663307)
+09BDD7 Filename Length       0020 (32)
+09BDD9 Extra Length          000B (11)
+09BDDB Filename              'documentos/docs1/tsdiagram2.jpeg'
+09BDFB Extra ID #1           9901 (39169) 'AES Encryption'
+09BDFD   Length              0007 (7)
+09BDFF   Vendor Version      0002 (2) 'AE-2'
+09BE01   Vendor ID           4541 (17729) 'AE'
+09BE03   Encryption Strength 03 (3) '256-bit encryption key'
+09BE04   Compression Method  0008 (8) 'Deflated'
+09BE06 AES Salt              9F 09 00 22 ED 82 F7 B5 DE F0 91 08 2C CF 50 19
+09BE16 AES Pwd Ver           D6 39
+09BE18 PAYLOAD
+139440 AES Auth              39 6B 8D A9 46 84 B4 C7 F1 AC
+
+13944A LOCAL HEADER #5       04034B50 (67324752)
+13944E Extract Zip Spec      33 (51) '5.1'
+13944F Extract OS            00 (0) 'MS-DOS'
+139450 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+139452 Compression Method    0063 (99) 'AES Encryption'
+139454 Modification Time     5D8EBA03 (1569634819) 'Mon Dec 14 23:16:06 2026'
+139458 CRC                   00000000 (0)
+13945C Compressed Size       0008E657 (583255)
+139460 Uncompressed Size     00092CB6 (601270)
+139464 Filename Length       0020 (32)
+139466 Extra Length          000B (11)
+139468 Filename              'documentos/docs1/tsdiagram3.jpeg'
+139488 Extra ID #1           9901 (39169) 'AES Encryption'
+13948A   Length              0007 (7)
+13948C   Vendor Version      0002 (2) 'AE-2'
+13948E   Vendor ID           4541 (17729) 'AE'
+139490   Encryption Strength 03 (3) '256-bit encryption key'
+139491   Compression Method  0008 (8) 'Deflated'
+139493 AES Salt              E0 B1 13 45 3A B9 7E 2C C8 2A 8C 4A CA 1D 0C 5B
+1394A3 AES Pwd Ver           43 8A
+1394A5 PAYLOAD
+1C7AE0 AES Auth              7A A0 7D 7B 71 2D A1 EC EE 45
+
+1C7AEA LOCAL HEADER #6       04034B50 (67324752)
+1C7AEE Extract Zip Spec      33 (51) '5.1'
+1C7AEF Extract OS            00 (0) 'MS-DOS'
+1C7AF0 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+1C7AF2 Compression Method    0063 (99) 'AES Encryption'
+1C7AF4 Modification Time     5D8EBA04 (1569634820) 'Mon Dec 14 23:16:08 2026'
+1C7AF8 CRC                   00000000 (0)
+1C7AFC Compressed Size       0009B42C (635948)
+1C7B00 Uncompressed Size     0009FE9C (655004)
+1C7B04 Filename Length       0020 (32)
+1C7B06 Extra Length          000B (11)
+1C7B08 Filename              'documentos/docs1/tsdiagram4.jpeg'
+1C7B28 Extra ID #1           9901 (39169) 'AES Encryption'
+1C7B2A   Length              0007 (7)
+1C7B2C   Vendor Version      0002 (2) 'AE-2'
+1C7B2E   Vendor ID           4541 (17729) 'AE'
+1C7B30   Encryption Strength 03 (3) '256-bit encryption key'
+1C7B31   Compression Method  0008 (8) 'Deflated'
+1C7B33 AES Salt              13 F2 9E CA 25 9A 62 05 06 17 3B 4D DF 5B 1F 30
+1C7B43 AES Pwd Ver           9C 74
+1C7B45 PAYLOAD
+262F55 AES Auth              C7 83 67 B2 0C 5C D2 81 E3 E4
+
+262F5F LOCAL HEADER #7       04034B50 (67324752)
+262F63 Extract Zip Spec      33 (51) '5.1'
+262F64 Extract OS            00 (0) 'MS-DOS'
+262F65 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+262F67 Compression Method    0063 (99) 'AES Encryption'
+262F69 Modification Time     5D8EBA07 (1569634823) 'Mon Dec 14 23:16:14 2026'
+262F6D CRC                   00000000 (0)
+262F71 Compressed Size       000A6926 (682278)
+262F75 Uncompressed Size     000AAF79 (700281)
+262F79 Filename Length       0020 (32)
+262F7B Extra Length          000B (11)
+262F7D Filename              'documentos/docs1/tsdiagram5.jpeg'
+262F9D Extra ID #1           9901 (39169) 'AES Encryption'
+262F9F   Length              0007 (7)
+262FA1   Vendor Version      0002 (2) 'AE-2'
+262FA3   Vendor ID           4541 (17729) 'AE'
+262FA5   Encryption Strength 03 (3) '256-bit encryption key'
+262FA6   Compression Method  0008 (8) 'Deflated'
+262FA8 AES Salt              73 A3 C7 BF 64 C4 EA 02 21 0A 6E DD 12 6F 38 ED
+262FB8 AES Pwd Ver           8F 10
+262FBA PAYLOAD
+3098C4 AES Auth              FC 10 8F 2B F2 FD A3 6F 90 94
+
+3098CE LOCAL HEADER #8       04034B50 (67324752)
+3098D2 Extract Zip Spec      14 (20) '2.0'
+3098D3 Extract OS            00 (0) 'MS-DOS'
+3098D4 General Purpose Flag  0000 (0)
+3098D6 Compression Method    0000 (0) 'Stored'
+3098D8 Modification Time     5D8F010D (1569653005) 'Tue Dec 15 00:08:26 2026'
+3098DC CRC                   00000000 (0)
+3098E0 Compressed Size       00000000 (0)
+3098E4 Uncompressed Size     00000000 (0)
+3098E8 Filename Length       0011 (17)
+3098EA Extra Length          0000 (0)
+3098EC Filename              'documentos/docs2/'
+
+3098FD LOCAL HEADER #9       04034B50 (67324752)
+309901 Extract Zip Spec      33 (51) '5.1'
+309902 Extract OS            00 (0) 'MS-DOS'
+309903 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+309905 Compression Method    0063 (99) 'AES Encryption'
+309907 Modification Time     5D8F00C1 (1569652929) 'Tue Dec 15 00:06:02 2026'
+30990B CRC                   00000000 (0)
+30990F Compressed Size       000207BB (133051)
+309913 Uncompressed Size     00020BD4 (134100)
+309917 Filename Length       0036 (54)
+309919 Extra Length          004B (75)
+#
+# WARNING: Offset 0x30991B: Could not decode 'utf-8-strict' Filename: UTF-8 "\xC6" does not map to Unicode
+#
+30991B Filename              'documentos/docs2/Captura de ecrÆ 2026-10-07 134602.png'
+309951 Extra ID #1           7075 (28789) 'Unicode Path [up]'
+309953   Length              003C (60)
+309955   Version             01 (1)
+309956   NameCRC32           1722F949 (388168009)
+30995A   UnicodeName         'documentos/docs2/Captura de ecrã 2026-10-07 134602.png'
+309991 Extra ID #2           9901 (39169) 'AES Encryption'
+309993   Length              0007 (7)
+309995   Vendor Version      0002 (2) 'AE-2'
+309997   Vendor ID           4541 (17729) 'AE'
+309999   Encryption Strength 03 (3) '256-bit encryption key'
+30999A   Compression Method  0008 (8) 'Deflated'
+30999C AES Salt              FA 22 45 E1 0D CA 22 3B 75 00 34 0E 39 42 E2 2B
+3099AC AES Pwd Ver           02 5E
+3099AE PAYLOAD
+32A14D AES Auth              F1 02 82 43 C0 64 19 2E 6C 6F
+
+32A157 LOCAL HEADER #10      04034B50 (67324752)
+32A15B Extract Zip Spec      33 (51) '5.1'
+32A15C Extract OS            00 (0) 'MS-DOS'
+32A15D General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+32A15F Compression Method    0063 (99) 'AES Encryption'
+32A161 Modification Time     5D8EBB02 (1569635074) 'Mon Dec 14 23:24:04 2026'
+32A165 CRC                   00000000 (0)
+32A169 Compressed Size       000000AA (170)
+32A16D Uncompressed Size     000001F6 (502)
+32A171 Filename Length       001C (28)
+32A173 Extra Length          000B (11)
+32A175 Filename              'documentos/docs2/desktop.ini'
+32A191 Extra ID #1           9901 (39169) 'AES Encryption'
+32A193   Length              0007 (7)
+32A195   Vendor Version      0002 (2) 'AE-2'
+32A197   Vendor ID           4541 (17729) 'AE'
+32A199   Encryption Strength 03 (3) '256-bit encryption key'
+32A19A   Compression Method  0008 (8) 'Deflated'
+32A19C AES Salt              DB C5 04 19 A6 3E 18 6C B1 47 72 06 49 E4 AC 78
+32A1AC AES Pwd Ver           79 A1
+32A1AE PAYLOAD               .Kr.....H.7..T....+...e3..T(.....Jvb@......Cm#...a....OO........T..9.....Rd]}....Y}I.......,47.5m...q$....O.Q.s.}..T..3S.6..h'...G..@
+                             ....?e@..
+32A23C AES Auth              2C DE 81 E6 79 D4 D0 DA AE A4
+
+32A246 LOCAL HEADER #11      04034B50 (67324752)
+32A24A Extract Zip Spec      33 (51) '5.1'
+32A24B Extract OS            00 (0) 'MS-DOS'
+32A24C General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+32A24E Compression Method    0063 (99) 'AES Encryption'
+32A250 Modification Time     5D8EBF0A (1569636106) 'Mon Dec 14 23:56:20 2026'
+32A254 CRC                   00000000 (0)
+32A258 Compressed Size       00028290 (164496)
+32A25C Uncompressed Size     000285E1 (165345)
+32A260 Filename Length       0031 (49)
+32A262 Extra Length          000B (11)
+32A264 Filename              'documentos/docs2/Screenshot 2026-11-04 121428.jpg'
+32A295 Extra ID #1           9901 (39169) 'AES Encryption'
+32A297   Length              0007 (7)
+32A299   Vendor Version      0002 (2) 'AE-2'
+32A29B   Vendor ID           4541 (17729) 'AE'
+32A29D   Encryption Strength 03 (3) '256-bit encryption key'
+32A29E   Compression Method  0008 (8) 'Deflated'
+32A2A0 AES Salt              54 73 A1 8A 17 06 3D 27 60 91 2C 77 EB 00 47 77
+32A2B0 AES Pwd Ver           99 61
+32A2B2 PAYLOAD
+352526 AES Auth              BD 40 8E 3D 41 2E 09 FF 44 B4
+
+352530 CENTRAL HEADER #1     02014B50 (33639248)
+352534 Created Zip Spec      3F (63) '6.3'
+352535 Created OS            00 (0) 'MS-DOS'
+352536 Extract Zip Spec      14 (20) '2.0'
+352537 Extract OS            00 (0) 'MS-DOS'
+352538 General Purpose Flag  0000 (0)
+35253A Compression Method    0000 (0) 'Stored'
+35253C Modification Time     5D8F0167 (1569653095) 'Tue Dec 15 00:11:14 2026'
+352540 CRC                   00000000 (0)
+352544 Compressed Size       00000000 (0)
+352548 Uncompressed Size     00000000 (0)
+35254C Filename Length       000B (11)
+35254E Extra Length          0024 (36)
+352550 Comment Length        0000 (0)
+352552 Disk Start            0000 (0)
+352554 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352556 Ext File Attributes   00000010 (16)
+       [Bit 4]               Directory
+35255A Local Header Offset   00000000 (0)
+35255E Filename              'documentos/'
+352569 Extra ID #1           000A (10) 'NTFS FileTimes'
+35256B   Length              0020 (32)
+35256D   Reserved            00000000 (0)
+352571   Tag1                0001 (1)
+352573   Size1               0018 (24)
+352575   Mtime               01DD8C28CB51BF6E (134417670728695662) 'Tue Dec 15 00:11:12 2026 869566200ns'
+35257D   Atime               0000000000000000 (0) 'No Date/Time'
+352585   Ctime               0000000000000000 (0) 'No Date/Time'
+
+35258D CENTRAL HEADER #2     02014B50 (33639248)
+352591 Created Zip Spec      3F (63) '6.3'
+352592 Created OS            00 (0) 'MS-DOS'
+352593 Extract Zip Spec      14 (20) '2.0'
+352594 Extract OS            00 (0) 'MS-DOS'
+352595 General Purpose Flag  0000 (0)
+352597 Compression Method    0000 (0) 'Stored'
+352599 Modification Time     5D8EBA67 (1569634919) 'Mon Dec 14 23:19:14 2026'
+35259D CRC                   00000000 (0)
+3525A1 Compressed Size       00000000 (0)
+3525A5 Uncompressed Size     00000000 (0)
+3525A9 Filename Length       0011 (17)
+3525AB Extra Length          0024 (36)
+3525AD Comment Length        0000 (0)
+3525AF Disk Start            0000 (0)
+3525B1 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+3525B3 Ext File Attributes   00000010 (16)
+       [Bit 4]               Directory
+3525B7 Local Header Offset   00000029 (41)
+3525BB Filename              'documentos/docs1/'
+3525CC Extra ID #1           000A (10) 'NTFS FileTimes'
+3525CE   Length              0020 (32)
+3525D0   Reserved            00000000 (0)
+3525D4   Tag1                0001 (1)
+3525D6   Size1               0018 (24)
+3525D8   Mtime               01DD8C2187C5E566 (134417639530685798) 'Mon Dec 14 23:19:13 2026 68579800ns'
+3525E0   Atime               0000000000000000 (0) 'No Date/Time'
+3525E8   Ctime               0000000000000000 (0) 'No Date/Time'
+
+3525F0 CENTRAL HEADER #3     02014B50 (33639248)
+3525F4 Created Zip Spec      3F (63) '6.3'
+3525F5 Created OS            00 (0) 'MS-DOS'
+3525F6 Extract Zip Spec      33 (51) '5.1'
+3525F7 Extract OS            00 (0) 'MS-DOS'
+3525F8 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+3525FA Compression Method    0063 (99) 'AES Encryption'
+3525FC Modification Time     5D8EB9F9 (1569634809) 'Mon Dec 14 23:15:50 2026'
+352600 CRC                   00000000 (0)
+352604 Compressed Size       0009BD1C (638236)
+352608 Uncompressed Size     000A07ED (657389)
+35260C Filename Length       0020 (32)
+35260E Extra Length          002F (47)
+352610 Comment Length        0000 (0)
+352612 Disk Start            0000 (0)
+352614 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352616 Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+35261A Local Header Offset   00000058 (88)
+35261E Filename              'documentos/docs1/tsdiagram1.jpeg'
+35263E Extra ID #1           000A (10) 'NTFS FileTimes'
+352640   Length              0020 (32)
+352642   Reserved            00000000 (0)
+352646   Tag1                0001 (1)
+352648   Size1               0018 (24)
+35264A   Mtime               01DD8C210DE0621B (134417637485601307) 'Mon Dec 14 23:15:48 2026 560130700ns'
+352652   Atime               0000000000000000 (0) 'No Date/Time'
+35265A   Ctime               0000000000000000 (0) 'No Date/Time'
+352662 Extra ID #2           9901 (39169) 'AES Encryption'
+352664   Length              0007 (7)
+352666   Vendor Version      0002 (2) 'AE-2'
+352668   Vendor ID           4541 (17729) 'AE'
+35266A   Encryption Strength 03 (3) '256-bit encryption key'
+35266B   Compression Method  0008 (8) 'Deflated'
+
+35266D CENTRAL HEADER #4     02014B50 (33639248)
+352671 Created Zip Spec      3F (63) '6.3'
+352672 Created OS            00 (0) 'MS-DOS'
+352673 Extract Zip Spec      33 (51) '5.1'
+352674 Extract OS            00 (0) 'MS-DOS'
+352675 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+352677 Compression Method    0063 (99) 'AES Encryption'
+352679 Modification Time     5D8EBA00 (1569634816) 'Mon Dec 14 23:16:00 2026'
+35267D CRC                   00000000 (0)
+352681 Compressed Size       0009D644 (644676)
+352685 Uncompressed Size     000A1F0B (663307)
+352689 Filename Length       0020 (32)
+35268B Extra Length          002F (47)
+35268D Comment Length        0000 (0)
+35268F Disk Start            0000 (0)
+352691 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352693 Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+352697 Local Header Offset   0009BDBD (638397)
+35269B Filename              'documentos/docs1/tsdiagram2.jpeg'
+3526BB Extra ID #1           000A (10) 'NTFS FileTimes'
+3526BD   Length              0020 (32)
+3526BF   Reserved            00000000 (0)
+3526C3   Tag1                0001 (1)
+3526C5   Size1               0018 (24)
+3526C7   Mtime               01DD8C211404347B (134417637588612219) 'Mon Dec 14 23:15:58 2026 861221900ns'
+3526CF   Atime               0000000000000000 (0) 'No Date/Time'
+3526D7   Ctime               0000000000000000 (0) 'No Date/Time'
+3526DF Extra ID #2           9901 (39169) 'AES Encryption'
+3526E1   Length              0007 (7)
+3526E3   Vendor Version      0002 (2) 'AE-2'
+3526E5   Vendor ID           4541 (17729) 'AE'
+3526E7   Encryption Strength 03 (3) '256-bit encryption key'
+3526E8   Compression Method  0008 (8) 'Deflated'
+
+3526EA CENTRAL HEADER #5     02014B50 (33639248)
+3526EE Created Zip Spec      3F (63) '6.3'
+3526EF Created OS            00 (0) 'MS-DOS'
+3526F0 Extract Zip Spec      33 (51) '5.1'
+3526F1 Extract OS            00 (0) 'MS-DOS'
+3526F2 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+3526F4 Compression Method    0063 (99) 'AES Encryption'
+3526F6 Modification Time     5D8EBA03 (1569634819) 'Mon Dec 14 23:16:06 2026'
+3526FA CRC                   00000000 (0)
+3526FE Compressed Size       0008E657 (583255)
+352702 Uncompressed Size     00092CB6 (601270)
+352706 Filename Length       0020 (32)
+352708 Extra Length          002F (47)
+35270A Comment Length        0000 (0)
+35270C Disk Start            0000 (0)
+35270E Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352710 Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+352714 Local Header Offset   0013944A (1283146)
+352718 Filename              'documentos/docs1/tsdiagram3.jpeg'
+352738 Extra ID #1           000A (10) 'NTFS FileTimes'
+35273A   Length              0020 (32)
+35273C   Reserved            00000000 (0)
+352740   Tag1                0001 (1)
+352742   Size1               0018 (24)
+352744   Mtime               01DD8C21175974AD (134417637644530861) 'Mon Dec 14 23:16:04 2026 453086100ns'
+35274C   Atime               0000000000000000 (0) 'No Date/Time'
+352754   Ctime               0000000000000000 (0) 'No Date/Time'
+35275C Extra ID #2           9901 (39169) 'AES Encryption'
+35275E   Length              0007 (7)
+352760   Vendor Version      0002 (2) 'AE-2'
+352762   Vendor ID           4541 (17729) 'AE'
+352764   Encryption Strength 03 (3) '256-bit encryption key'
+352765   Compression Method  0008 (8) 'Deflated'
+
+352767 CENTRAL HEADER #6     02014B50 (33639248)
+35276B Created Zip Spec      3F (63) '6.3'
+35276C Created OS            00 (0) 'MS-DOS'
+35276D Extract Zip Spec      33 (51) '5.1'
+35276E Extract OS            00 (0) 'MS-DOS'
+35276F General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+352771 Compression Method    0063 (99) 'AES Encryption'
+352773 Modification Time     5D8EBA04 (1569634820) 'Mon Dec 14 23:16:08 2026'
+352777 CRC                   00000000 (0)
+35277B Compressed Size       0009B42C (635948)
+35277F Uncompressed Size     0009FE9C (655004)
+352783 Filename Length       0020 (32)
+352785 Extra Length          002F (47)
+352787 Comment Length        0000 (0)
+352789 Disk Start            0000 (0)
+35278B Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+35278D Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+352791 Local Header Offset   001C7AEA (1866474)
+352795 Filename              'documentos/docs1/tsdiagram4.jpeg'
+3527B5 Extra ID #1           000A (10) 'NTFS FileTimes'
+3527B7   Length              0020 (32)
+3527B9   Reserved            00000000 (0)
+3527BD   Tag1                0001 (1)
+3527BF   Size1               0018 (24)
+3527C1   Mtime               01DD8C211968567F (134417637679060607) 'Mon Dec 14 23:16:07 2026 906060700ns'
+3527C9   Atime               0000000000000000 (0) 'No Date/Time'
+3527D1   Ctime               0000000000000000 (0) 'No Date/Time'
+3527D9 Extra ID #2           9901 (39169) 'AES Encryption'
+3527DB   Length              0007 (7)
+3527DD   Vendor Version      0002 (2) 'AE-2'
+3527DF   Vendor ID           4541 (17729) 'AE'
+3527E1   Encryption Strength 03 (3) '256-bit encryption key'
+3527E2   Compression Method  0008 (8) 'Deflated'
+
+3527E4 CENTRAL HEADER #7     02014B50 (33639248)
+3527E8 Created Zip Spec      3F (63) '6.3'
+3527E9 Created OS            00 (0) 'MS-DOS'
+3527EA Extract Zip Spec      33 (51) '5.1'
+3527EB Extract OS            00 (0) 'MS-DOS'
+3527EC General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+3527EE Compression Method    0063 (99) 'AES Encryption'
+3527F0 Modification Time     5D8EBA07 (1569634823) 'Mon Dec 14 23:16:14 2026'
+3527F4 CRC                   00000000 (0)
+3527F8 Compressed Size       000A6926 (682278)
+3527FC Uncompressed Size     000AAF79 (700281)
+352800 Filename Length       0020 (32)
+352802 Extra Length          002F (47)
+352804 Comment Length        0000 (0)
+352806 Disk Start            0000 (0)
+352808 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+35280A Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+35280E Local Header Offset   00262F5F (2502495)
+352812 Filename              'documentos/docs1/tsdiagram5.jpeg'
+352832 Extra ID #1           000A (10) 'NTFS FileTimes'
+352834   Length              0020 (32)
+352836   Reserved            00000000 (0)
+35283A   Tag1                0001 (1)
+35283C   Size1               0018 (24)
+35283E   Mtime               01DD8C211BEA8B5E (134417637721148254) 'Mon Dec 14 23:16:12 2026 114825400ns'
+352846   Atime               0000000000000000 (0) 'No Date/Time'
+35284E   Ctime               0000000000000000 (0) 'No Date/Time'
+352856 Extra ID #2           9901 (39169) 'AES Encryption'
+352858   Length              0007 (7)
+35285A   Vendor Version      0002 (2) 'AE-2'
+35285C   Vendor ID           4541 (17729) 'AE'
+35285E   Encryption Strength 03 (3) '256-bit encryption key'
+35285F   Compression Method  0008 (8) 'Deflated'
+
+352861 CENTRAL HEADER #8     02014B50 (33639248)
+352865 Created Zip Spec      3F (63) '6.3'
+352866 Created OS            00 (0) 'MS-DOS'
+352867 Extract Zip Spec      14 (20) '2.0'
+352868 Extract OS            00 (0) 'MS-DOS'
+352869 General Purpose Flag  0000 (0)
+35286B Compression Method    0000 (0) 'Stored'
+35286D Modification Time     5D8F010D (1569653005) 'Tue Dec 15 00:08:26 2026'
+352871 CRC                   00000000 (0)
+352875 Compressed Size       00000000 (0)
+352879 Uncompressed Size     00000000 (0)
+35287D Filename Length       0011 (17)
+35287F Extra Length          0024 (36)
+352881 Comment Length        0000 (0)
+352883 Disk Start            0000 (0)
+352885 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352887 Ext File Attributes   00000011 (17)
+       [Bit 0]               Read-Only
+       [Bit 4]               Directory
+35288B Local Header Offset   003098CE (3184846)
+35288F Filename              'documentos/docs2/'
+3528A0 Extra ID #1           000A (10) 'NTFS FileTimes'
+3528A2   Length              0020 (32)
+3528A4   Reserved            00000000 (0)
+3528A8   Tag1                0001 (1)
+3528AA   Size1               0018 (24)
+3528AC   Mtime               01DD8C2866E13482 (134417669043598466) 'Tue Dec 15 00:08:24 2026 359846600ns'
+3528B4   Atime               0000000000000000 (0) 'No Date/Time'
+3528BC   Ctime               0000000000000000 (0) 'No Date/Time'
+
+3528C4 CENTRAL HEADER #9     02014B50 (33639248)
+3528C8 Created Zip Spec      3F (63) '6.3'
+3528C9 Created OS            00 (0) 'MS-DOS'
+3528CA Extract Zip Spec      33 (51) '5.1'
+3528CB Extract OS            00 (0) 'MS-DOS'
+3528CC General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+3528CE Compression Method    0063 (99) 'AES Encryption'
+3528D0 Modification Time     5D8F00C1 (1569652929) 'Tue Dec 15 00:06:02 2026'
+3528D4 CRC                   00000000 (0)
+3528D8 Compressed Size       000207BB (133051)
+3528DC Uncompressed Size     00020BD4 (134100)
+3528E0 Filename Length       0036 (54)
+3528E2 Extra Length          006F (111)
+3528E4 Comment Length        0000 (0)
+3528E6 Disk Start            0000 (0)
+3528E8 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+3528EA Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+3528EE Local Header Offset   003098FD (3184893)
+#
+# WARNING: Offset 0x3528F2: Could not decode 'utf-8-strict' Filename: UTF-8 "\xC6" does not map to Unicode
+#
+3528F2 Filename              'documentos/docs2/Captura de ecrÆ 2026-10-07 134602.png'
+352928 Extra ID #1           000A (10) 'NTFS FileTimes'
+35292A   Length              0020 (32)
+35292C   Reserved            00000000 (0)
+352930   Tag1                0001 (1)
+352932   Size1               0018 (24)
+352934   Mtime               01DD8C281105AB0A (134417667603147530) 'Tue Dec 15 00:06:00 2026 314753000ns'
+35293C   Atime               0000000000000000 (0) 'No Date/Time'
+352944   Ctime               0000000000000000 (0) 'No Date/Time'
+35294C Extra ID #2           7075 (28789) 'Unicode Path [up]'
+35294E   Length              003C (60)
+352950   Version             01 (1)
+352951   NameCRC32           1722F949 (388168009)
+352955   UnicodeName         'documentos/docs2/Captura de ecrã 2026-10-07 134602.png'
+35298C Extra ID #3           9901 (39169) 'AES Encryption'
+35298E   Length              0007 (7)
+352990   Vendor Version      0002 (2) 'AE-2'
+352992   Vendor ID           4541 (17729) 'AE'
+352994   Encryption Strength 03 (3) '256-bit encryption key'
+352995   Compression Method  0008 (8) 'Deflated'
+
+352997 CENTRAL HEADER #10    02014B50 (33639248)
+35299B Created Zip Spec      3F (63) '6.3'
+35299C Created OS            00 (0) 'MS-DOS'
+35299D Extract Zip Spec      33 (51) '5.1'
+35299E Extract OS            00 (0) 'MS-DOS'
+35299F General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+3529A1 Compression Method    0063 (99) 'AES Encryption'
+3529A3 Modification Time     5D8EBB02 (1569635074) 'Mon Dec 14 23:24:04 2026'
+3529A7 CRC                   00000000 (0)
+3529AB Compressed Size       000000AA (170)
+3529AF Uncompressed Size     000001F6 (502)
+3529B3 Filename Length       001C (28)
+3529B5 Extra Length          002F (47)
+3529B7 Comment Length        0000 (0)
+3529B9 Disk Start            0000 (0)
+3529BB Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+3529BD Ext File Attributes   00000006 (6)
+       [Bit 1]               Hidden
+       [Bit 2]               System
+3529C1 Local Header Offset   0032A157 (3318103)
+3529C5 Filename              'documentos/docs2/desktop.ini'
+3529E1 Extra ID #1           000A (10) 'NTFS FileTimes'
+3529E3   Length              0020 (32)
+3529E5   Reserved            00000000 (0)
+3529E9   Tag1                0001 (1)
+3529EB   Size1               0018 (24)
+3529ED   Mtime               01DD8C22340DB133 (134417642421072179) 'Mon Dec 14 23:24:02 2026 107217900ns'
+3529F5   Atime               0000000000000000 (0) 'No Date/Time'
+3529FD   Ctime               0000000000000000 (0) 'No Date/Time'
+352A05 Extra ID #2           9901 (39169) 'AES Encryption'
+352A07   Length              0007 (7)
+352A09   Vendor Version      0002 (2) 'AE-2'
+352A0B   Vendor ID           4541 (17729) 'AE'
+352A0D   Encryption Strength 03 (3) '256-bit encryption key'
+352A0E   Compression Method  0008 (8) 'Deflated'
+
+352A10 CENTRAL HEADER #11    02014B50 (33639248)
+352A14 Created Zip Spec      3F (63) '6.3'
+352A15 Created OS            00 (0) 'MS-DOS'
+352A16 Extract Zip Spec      33 (51) '5.1'
+352A17 Extract OS            00 (0) 'MS-DOS'
+352A18 General Purpose Flag  0001 (1)
+       [Bit  0]              1 'Encryption'
+352A1A Compression Method    0063 (99) 'AES Encryption'
+352A1C Modification Time     5D8EBF0A (1569636106) 'Mon Dec 14 23:56:20 2026'
+352A20 CRC                   00000000 (0)
+352A24 Compressed Size       00028290 (164496)
+352A28 Uncompressed Size     000285E1 (165345)
+352A2C Filename Length       0031 (49)
+352A2E Extra Length          002F (47)
+352A30 Comment Length        0000 (0)
+352A32 Disk Start            0000 (0)
+352A34 Int File Attributes   0000 (0)
+       [Bit 0]               0 'Binary Data'
+352A36 Ext File Attributes   00000020 (32)
+       [Bit 5]               Archive
+352A3A Local Header Offset   0032A246 (3318342)
+352A3E Filename              'documentos/docs2/Screenshot 2026-11-04 121428.jpg'
+352A6F Extra ID #1           000A (10) 'NTFS FileTimes'
+352A71   Length              0020 (32)
+352A73   Reserved            00000000 (0)
+352A77   Tag1                0001 (1)
+352A79   Size1               0018 (24)
+352A7B   Mtime               01DD8C26B659D472 (134417661786969202) 'Mon Dec 14 23:56:18 2026 696920200ns'
+352A83   Atime               0000000000000000 (0) 'No Date/Time'
+352A8B   Ctime               0000000000000000 (0) 'No Date/Time'
+352A93 Extra ID #2           9901 (39169) 'AES Encryption'
+352A95   Length              0007 (7)
+352A97   Vendor Version      0002 (2) 'AE-2'
+352A99   Vendor ID           4541 (17729) 'AE'
+352A9B   Encryption Strength 03 (3) '256-bit encryption key'
+352A9C   Compression Method  0008 (8) 'Deflated'
+
+352A9E END CENTRAL HEADER    06054B50 (101010256)
+352AA2 Number of this disk   0000 (0)
+352AA4 Central Dir Disk no   0000 (0)
+352AA6 Entries in this disk  000B (11)
+352AA8 Total Entries         000B (11)
+352AAA Size of Central Dir   0000056E (1390)
+352AAE Offset to Central Dir 00352530 (3482928)
+352AB2 Comment Length        0000 (0)
+#
+# Warning Count: 2
+#
+# Done

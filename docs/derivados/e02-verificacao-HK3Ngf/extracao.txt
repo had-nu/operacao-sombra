@@ -1,0 +1,5 @@
+UTC: 2026-12-18T16:34:23.539795+00:00
+Python: 3.14.10
+Parte MIME: 4 | image/png | inline | base64
+Origem: docs/trabalho/propostas_revistas_lusitatechs.eml | SHA-256: 61cdb16d57456ba282d1cd00e67014bb410e4d08f725b396a8765d80abb59ba3
+Derivado: docs/derivados/e02-verificacao-HK3Ngf/assinatura_lusitatechs.png | 20416 bytes | SHA-256: 8eca760429427775998cb0d6bc25805f6e69243217146f9bc1cbfc776cb4d0e8

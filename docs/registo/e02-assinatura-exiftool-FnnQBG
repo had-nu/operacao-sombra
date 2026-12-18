@@ -1,0 +1,20 @@
+[ExifTool]      ExifToolVersion                 : 13.65
+[System]        FileName                        : assinatura_lusitatechs.png
+[System]        Directory                       : docs/derivados
+[System]        FileSize                        : 20 kB
+[System]        FileModifyDate                  : 2026:12:16 20:56:57+00:00
+[System]        FileAccessDate                  : 2026:12:16 20:56:57+00:00
+[System]        FileInodeChangeDate             : 2026:12:16 20:56:57+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : PNG
+[File]          FileTypeExtension               : png
+[File]          MIMEType                        : image/png
+[PNG]           ImageWidth                      : 640
+[PNG]           ImageHeight                     : 190
+[PNG]           BitDepth                        : 8
+[PNG]           ColorType                       : RGB with Alpha
+[PNG]           Compression                     : Deflate/Inflate
+[PNG]           Filter                          : Adaptive
+[PNG]           Interlace                       : Noninterlaced
+[Composite]     ImageSize                       : 640x190
+[Composite]     Megapixels                      : 0.122

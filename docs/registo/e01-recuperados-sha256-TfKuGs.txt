@@ -1,0 +1,8 @@
+3c5701eca18bd78b6c931e06231256b6a0c37616621d09f087e3ee992925ab82  docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram1.jpeg
+276bcd3fc059372829b06f3919fea2a882f4c2d0dcc2f56aab0259665a6b44e8  docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram2.jpeg
+82c0212be143dc540941593d736b8e64307f7c2ff4a8e6ae50c059881c9328a4  docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram3.jpeg
+fc6df298ebac4bfd43ae2c3c4bddcbb7b48e6993aaf0f405696cef2cc223dacb  docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram4.jpeg
+d9b2df328386c555c01e83fc6fb576d0e055a5cb35e975ced6463cb0551fc589  docs/registo/extracao/e01-TL0qlr/documentos/docs1/tsdiagram5.jpeg
+5bcc5d99d59b03f244e76bc7d6684dfd2f753c8fdf6cab4c779ffdc60dab969e  docs/registo/extracao/e01-TL0qlr/documentos/docs2/Captura de ecrã 2026-10-07 134602.png
+5654d0ae6733209e1b7c01a6b3911ebb28a318a7953da8f23660ce62912a763b  docs/registo/extracao/e01-TL0qlr/documentos/docs2/desktop.ini
+dde5f0de8783aa101416b5e4f2ff203bed788b8d85b0a4546ae948a583e0702e  docs/registo/extracao/e01-TL0qlr/documentos/docs2/Screenshot 2026-11-04 121428.jpg

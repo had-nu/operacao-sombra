@@ -1,0 +1,29 @@
+  ExifToolVersion = 13.65
+  FileName = assinatura_lusitatechs.png
+  Directory = docs/derivados
+  FileSize = 20416
+  FileModifyDate = 1797454617
+  FileAccessDate = 1797454617
+  FileInodeChangeDate = 1797454617
+  FilePermissions = 33188
+  FileType = PNG
+  FileTypeExtension = PNG
+  MIMEType = image/png
+PNG IHDR (13 bytes):
+  + [BinaryData directory, 13 bytes]
+  | ImageWidth = 640
+  | - Tag 0x0000 (4 bytes, int32u[1])
+  | ImageHeight = 190
+  | - Tag 0x0004 (4 bytes, int32u[1])
+  | BitDepth = 8
+  | - Tag 0x0008 (1 bytes, int8u[1])
+  | ColorType = 6
+  | - Tag 0x0009 (1 bytes, int8u[1])
+  | Compression = 0
+  | - Tag 0x000a (1 bytes, int8u[1])
+  | Filter = 0
+  | - Tag 0x000b (1 bytes, int8u[1])
+  | Interlace = 0
+  | - Tag 0x000c (1 bytes, int8u[1])
+PNG IDAT (1 chunk, total 20359 bytes)
+PNG IEND (end of image)

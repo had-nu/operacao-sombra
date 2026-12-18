@@ -1,0 +1,20 @@
+
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+ 64-bit locale=pt_BR.UTF-8 Threads:8 OPEN_MAX:1048576, ASM
+
+Scanning the drive for archives:
+1 file, 3484340 bytes (3403 KiB)
+
+Testing archive: docs/trabalho/documentos.zip
+--
+Path = docs/trabalho/documentos.zip
+Type = zip
+Physical Size = 3484340
+
+
+Everything is Ok
+
+Folders: 3
+Files: 8
+Size:       3577198
+Compressed: 3484340
